@@ -18,4 +18,4 @@ Quick links:
 * [Configuration](../wiki/Configuration) 
 * [Themes](../wiki/Themes) 
 * [Advanced](../wiki/Advanced) 
-* [Known Issues](../../issues)
+* [Known Issues](../issues)
