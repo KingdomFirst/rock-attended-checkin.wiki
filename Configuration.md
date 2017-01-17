@@ -1,4 +1,4 @@
-Since Attended Check-in is a plugin, configuration is controlled through the [Workflow](#workflow) or contained in the Block Settings for each page.  The list below documents what Block settings are available for each page.
+Since Attended Check-in is a plugin, configuration is controlled through the [Workflow](../wiki/workflow) or contained in the Block Settings for each page.  The list below documents what Block settings are available for each page.
 
 You can access these settings from `Admin Tools > CMS Configuration > Page Map`, expanding the Attended Check-in section, expanding the Page, then clicking the Gear icon for the Block.
 
