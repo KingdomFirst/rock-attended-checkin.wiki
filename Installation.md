@@ -1,6 +1,6 @@
 If you've gotten this far, you've probably already found the [Rock Shop](http://rock.rocksolidchurchdemo.com/RockShop).  Download Attended Check-in through the Rock Shop to add it to your organization's Rock instance.  
 
-If you're the adventurous developer type, see [Advanced](#Advanced) for instructions how to download and run locally.
+If you're the adventurous developer type, see [Advanced](../Advanced) for instructions how to download and run locally.
 
 Once you've installed Attended Check-in, the default route will be `[yourrockinstance]`/attendedcheckin. 
 
