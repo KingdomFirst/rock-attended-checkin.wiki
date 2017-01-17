@@ -4,7 +4,7 @@
 
 The first page you come to when you launch check-in is the administration screen.  This page will display all the Check-in Areas configured for your current Kiosk (Device), based on that Kiosk's Location.  This can include children's check-in areas as well as serving group check-in areas.  Select the desired Areas, then click the Next arrow (at the top right).
 
-The selections you make on this page will be remembered for future check-in sessions.  If you want a test Label to print on the printer configured for this Kiosk, press Ctrl + Shift + I.  The test label content can be set in [Configuration](#configuration).
+The selections you make on this page will be remembered for future check-in sessions.  If you want a test Label to print on the printer configured for this Kiosk, press Ctrl + Shift + I.  The test label content can be set in [Configuration](../wiki/configuration).
 
 ```
 Note: For security reasons, Attended Check-in requires a Rock administrator to preconfigure a device. 
