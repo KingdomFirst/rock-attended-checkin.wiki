@@ -12,10 +12,10 @@ terms used interchangeably).
 ```
 
 Quick links: 
-* [Installation](../Installation) 
-* [Walkthrough](../Walkthrough) 
-* [Workflow](../Workflow) 
-* [Configuration](../Configuration) 
-* [Themes](../Themes) 
-* [Advanced](../Advanced) 
+* [Installation](../wiki/Installation) 
+* [Walkthrough](../wiki/Walkthrough) 
+* [Workflow](../wiki/Workflow) 
+* [Configuration](../wiki/Configuration) 
+* [Themes](../wiki/Themes) 
+* [Advanced](../wiki/Advanced) 
 * [Known Issues](../../issues)
